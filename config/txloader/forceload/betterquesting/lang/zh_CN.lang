@@ -3781,7 +3781,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKew.desc=许多TecTech的多方块机器
 
 # Quest: Lasers Solve Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.name=§b§l激光解决一切
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=激光仓是发送大电流能量的高端方式，高端到它最低都能发出256A。然后是1024A，4096A，16384A+等电流数，依此类推。激光仓实在是太强大，导致除了§o黑科技§rTecTech以外，只有少量多方块机器支持它们：兰波顿超级电容库、巨型工业高炉、吸热冰箱，以及能源站。请记住，激光真空管、激光源仓和激光靶仓都需要涂色才能正常使用。另外，激光源仓=输出，激光靶仓=输入。激光真空管不能分流或转向，要使激光转向，请使用[note]有源变压器[/note]。到后面你可以用激光真空反射镜来转向激光真空管，但不能用它分流激光。%n%n[note]激光仓可以在GUI中调整其工作电流数。[/note]%n%n[warn]请注意，用非常高电流的激光仓时要小心，因为每个激光仓的每A电流都会有1 EU/s的被动损耗。例如，一个256A的激光源仓和256A的激光靶仓无论正在传输多少电流，它们每秒都会固定消耗256 EU。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=激光仓是发送大电流能量的高端方式，高端到它最低都能发出256A。然后是1024A，4096A，16384A+等电流数，依此类推。激光仓实在是太强大，导致除了§o黑科技§rTecTech以外，只有少量多方块机器支持它们：兰波顿超级电容库、放热壁炉、吸热冰箱，以及能源站。请记住，激光真空管、激光源仓和激光靶仓都需要涂色才能正常使用。另外，激光源仓=输出，激光靶仓=输入。激光真空管不能分流或转向，要使激光转向，请使用[note]有源变压器[/note]。到后面你可以用激光真空反射镜来转向激光真空管，但不能用它分流激光。%n%n[note]激光仓可以在GUI中调整其工作电流数。[/note]%n%n[warn]请注意，用非常高电流的激光仓时要小心，因为每个激光仓的每A电流都会有1 EU/s的被动损耗。例如，一个256A的激光源仓和256A的激光靶仓无论正在传输多少电流，它们每秒都会固定消耗256 EU。[/warn]
 
 # Quest: Enriched Naquadah Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALZw.name=§b§l富集硅岩锭
@@ -4388,7 +4388,7 @@ betterquesting.quest.n8PKF63sSSi0y8ZBb2RIKQ.desc=在完成绝对重子完美净�
 
 # Quest: Biocatalyzed Propulsion Fluid
 betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.name=§5§l§n生物催化推进液
-betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了塞赫美特，也就是那颗环绕马赫斯运行的卫星，你终于能开始制造§5§l生物催化推进液§r（BPF）了。%n%n生物催化推进液是§9离心中枢-2737§r所需的高级燃料，提供额外§2§l1.25倍§r的并行数，并且你终于能够处理需求§a§l重模式§r的配方了。%n%n[note]如果你正好在做不上天挑战，请查看§n卢米坡德树苗§r的配方或是使用含有Herba要素的蕴魔种子。[/note]
+betterquesting.quest.omilMDAFTVWzvZwo0SmnMw.desc=既然你抵达了马赫斯，也就是那颗环绕塞赫美特运行的卫星，你终于能开始制造§5§l生物催化推进液§r（BPF）了。%n%n生物催化推进液是§9离心中枢-2737§r所需的高级燃料，提供额外§2§l1.25倍§r的并行数，并且你终于能够处理需求§a§l重模式§r的配方了。%n%n[note]如果你正好在做不上天挑战，请查看§n卢米坡德树苗§r的配方或是使用含有Herba要素的蕴魔种子。[/note]
 
 # Quest: NAC™: Optical Package
 betterquesting.quest.oyyde6hbRUOyVcAf7IP5HA.name=§5§l§n纳米芯片组装复合体§r§5§n™§r§5§n§l：光学电路扩展包
@@ -4887,7 +4887,7 @@ betterquesting.quest.fTEQD_w8TTerm_ETSVcBmA.desc=星门的框架。你不会想�
 
 # Quest: Simulating a Solar System
 betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.name=§4§l§n模拟一个太阳系
-betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=几乎和真的一样昂贵，对吧？不用担心，这个星门和目前的成就只是个开始。%n%n[note]我们的旅程暂时告一段落，进入了UXV时代，也就是鸿蒙之眼时代。%n%n2023年，游戏不断被推向新的高度。鸿蒙之眼和直到UXV级别的机器部件都已经出现。多方块结构已经获得了无数的便利性提升，包括1toc、批处理、溢出保护，以及众多AE2新增内容：如样板输入总线、存储输入仓、请求器等。自动化从未如此简单，但目标却从未如此遥远。硅岩燃料现在有了多个等级。能够一直用到游戏后期。甚至可以与（现已修复的）戴森云竞争，但仍然不及最大化的鸿蒙之眼产生的巨大能量（12.8T EU/t！）%n%n最初，星门的配方似乎不可能实现，需要在数百个最大化的鸿蒙之眼上运行数月，这促使进行了一些后期的调整使星门的实现更现实。在调整之后，竞赛再次开始，这次是在§aJohny709§r和§aGDCloud§r之间。§aJohny§r在最后阶段耗尽了精力，而§aGDCloud§r被另一个默默的竞争者§aStarStack§r超越，后者于§a2023年6月26日§r首次攻克了这一挑战。%n%n这不仅仅是第一次，还标志着“团队挑战赛时代”的开始，出现了更大量的挑战，例如§aBallers Run§r（推动该时代的发展）、§aBee Run§r（对GTNH项目及其整体管理产生了广泛影响）和§aCell Run 2§r（当时最快的星门挑战，用时仅用73天，推广了许多自动化技术，如请求器下单产线）。%n%n此外，这个版本见证了第一位玩家达成“GTNH之神”，即第三次完成星门挑战。§aGDCloud§r作为§aCell Run 2§r的一员于§a2024年6月23日§r获得了这个称号。此后，还有三位玩家达成了这一成就：§aRamspace§r于§a2024年9月29日§r。以及§aStaffiX§r和§aserenibyss§r在一次团队挑战中于§a2024年11月17日§r。%n%nP.S.：以下是和往常一样的清单：%n-新的多方块结构，如高强度激光蚀刻机、流体塑形机、工业高压釜等。%n-诸神之锻炉、黑洞压缩机、反物质发电、T4精密组装机。%n-DTPF维度收敛、部件装配线的等级加速、大型真空冷冻机的亚空间冷却模式、MK-V聚变提速亚稳态鿫。%n-无线数据仓、无线光学接口、Debug未定元解析器。%n-人造宇宙存储元件、智能阻挡模式。[/note]
+betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=几乎和真的一样昂贵，对吧？不用担心，这个星门和目前的成就只是个开始。%n%n[note]我们的旅程暂时告一段落，进入了UXV时代，也就是鸿蒙之眼时代。%n%n2023年，游戏不断被推向新的高度。鸿蒙之眼和直到UXV级别的机器部件都已经出现。多方块结构已经获得了无数的便利性提升，包括1toc、批处理、溢出保护，以及众多AE2新增内容：如样板输入总线、存储输入仓、请求器等。自动化从未如此简单，但目标却从未如此遥远。硅岩燃料现在有了多个等级。能够一直用到游戏后期。甚至可以与（现已修复的）戴森云竞争，但仍然不及最大化的鸿蒙之眼产生的巨大能量（12.8T EU/t！）%n%n最初，星门的配方似乎不可能实现，需要在数百个最大化的鸿蒙之眼上运行数月，这促使进行了一些后期的调整使星门的实现更现实。在调整之后，竞赛再次开始，这次是在§aJohny709§r和§aGDCloud§r之间。§aJohny§r在最后阶段耗尽了精力，而§aGDCloud§r被另一个默默的竞争者§aStarStack§r超越，后者于§a2023年6月26日§r首次攻克了这一挑战。%n%n这不仅仅是第一次，还标志着“团队挑战赛时代”的开始，出现了更大量的挑战，例如§aBallers Run§r（推动该时代的发展）、§aBee Run§r（对GTNH项目及其整体管理产生了广泛影响）和§aCell Run 2§r（当时最快的星门挑战，用时仅用73天，推广了许多自动化技术，如请求器下单产线）。%n%n此外，这个版本见证了第一位玩家达成“GTNH之神”，即第三次完成星门挑战。§aGDCloud§r作为§aCell Run 2§r的一员于§a2024年6月23日§r获得了这个称号。此后，还有三位玩家达成了这一成就：§aRamspace§r于§a2024年9月29日§r。以及§aStaffiX§r和§aserenibyss§r在一次团队挑战中于§a2024年11月17日§r。%n%nP.S.：以下是和往常一样的清单：%n-新的多方块结构，如高强度激光蚀刻机、大规模固化器、工业高压釜等。%n-诸神之锻炉、黑洞压缩机、反物质发电、T4精密组装机。%n-DTPF维度收敛、部件装配线的等级加速、大型真空冷冻机的亚空间冷却模式、MK-V聚变提速亚稳态鿫。%n-无线数据仓、无线光学接口、Debug未定元解析器。%n-人造宇宙存储元件、智能阻挡模式。[/note]
 
 # Quest: T3 Exo-Foundry
 betterquesting.quest.iLn_-6-LSk-wEOfi9muW3w.name=§4§l§nT3 异星铸造塔
@@ -7258,23 +7258,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后�
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§l更好的玻璃，升级：EV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=下一阶硼玻璃需要钛。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让巨型工业高炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=下一阶硼玻璃需要钛。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
 
 # Quest: IV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.name=§9§lIV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=下一阶硼玻璃需要钨钢。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让巨型工业高炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。%n%n[note]PS：如果你只需要用它制造机器的话，可以看看钍钇玻璃方块。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=下一阶硼玻璃需要钨钢。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。%n%n[note]PS：如果你只需要用它制造机器的话，可以看看钍钇玻璃方块。[/note]
 
 # Quest: LuV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.name=§d§lLuV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=下一阶硼玻璃需要镀铑钯。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让巨型工业高炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=下一阶硼玻璃需要镀铑钯。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
 
 # Quest: ZPM Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.name=§b§lZPM玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=下一阶硼玻璃需要铱。 更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让巨型工业高炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=下一阶硼玻璃需要铱。 更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
 
 # Quest: UV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.name=§2§l§nUV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=下一阶硼玻璃需要锇。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让巨型工业高炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=下一阶硼玻璃需要锇。更高阶的玻璃可以让细菌培养缸支持更高阶的配方，让放热壁炉支持高阶能源仓，也能使兰波顿超级电容库支持更高阶的电容。或仅用于制造机器。
 
 # Quest: Bacterial Vat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAQ.name=§6§l细菌培养缸
@@ -7382,7 +7382,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMSA.desc=研磨处理线是另一种可�
 
 # Quest: Infinity Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.name=§6§l升级无尽线圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc=以宇宙自身的伟力熔炼。%n%n这种不可思议的材料在此前似乎根本无法加工成线圈方块。其特性极为理想，即便在极端温度下也非常稳定，可也正是这一点，导致它无法被卷绕成线圈。%n%n不过，当你开始考虑引入更“智能”的东西时，情况便发生了改变。通过集成一个湿件主机或更高级的UHV电路板，无尽线圈终于问世，由你耗费数月创造出的电路板上那永不倦怠的智慧之眼所掌控。从此，这些眼睛将守护你的多方块机器。%n%n提供11701K的基础炉温。你可以用它来升级工业高炉，不过到了这个阶段，它更可能是用在巨型工业高炉或超维度等离子锻炉上。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc=以宇宙自身的伟力熔炼。%n%n这种不可思议的材料在此前似乎根本无法加工成线圈方块。其特性极为理想，即便在极端温度下也非常稳定，可也正是这一点，导致它无法被卷绕成线圈。%n%n不过，当你开始考虑引入更“智能”的东西时，情况便发生了改变。通过集成一个湿件主机或更高级的UHV电路板，无尽线圈终于问世，由你耗费数月创造出的电路板上那永不倦怠的智慧之眼所掌控。从此，这些眼睛将守护你的多方块机器。%n%n提供11701K的基础炉温。你可以用它来升级工业高炉，不过到了这个阶段，它更可能是用在放热壁炉或超维度等离子锻炉上。
 
 # Quest: Eternal Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.name=§9§l§n§6§l升级永恒线圈
@@ -8431,37 +8431,9 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFig.desc=……在我的梦里。要是�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiw.name=谁在乎一点癌症……
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiw.desc=……要是你可以不必脱光衣服为纳米套装充电？%n无线充电器可以为你的装甲和工具充电，而无需将其放入电池缓冲区。%n%n仅能为小于或等于充电器电压等级的装甲或工具充电。%n%n辐射？你并不需要生孩子……
 
-# Quest: Lapotronic Energy Storage Unit
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHA.name=兰波顿能量存储矩阵（LESU）
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHA.desc=兰波顿能量存储矩阵（LESU）是目前GT能使用的机器中最古老的机器之一。它出现于Minecraft 1.3.X版本时期，但为了适应这个整合包，它被重做了。你可以添加几乎无限多的LESU机械方块，然后你就会有巨量的能量存储。你甚至可以住在你的电池里。%n%n[note]PS：这玩意是辣鸡，别做。或许某天有人会重做或者增强它吧。[/note]
-
 # Quest: Manual Transformer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHg.name=可调变压器
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHHg.desc=你是否被建造一长串分级变压器搞得晕头转向？不想让你的基地有爆炸的风险？想要使用TecTech的64安能源仓和动力仓来转换你的电力？制作一个可调变压器吧！%n%n仓室必须紧邻变压器绕组方块放置，动力仓在上方，能源仓在下方。变压器绕组方块的高度最高可以增加到8格。%n%n[note]还需要消声仓、能源仓和动力仓。 不保证稳定工作，只能祝你好运。[/note]
-
-# Quest: L.E.S.U. Upgrade - LV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIQ.name=LESU升级-LV等级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIQ.desc=将这么多LESU机械方块添加到你的LESU，即可将其从ULV升级至LV等级。
-
-# Quest: L.E.S.U. Upgrade - MV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIg.name=LESU升级-MV等级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIg.desc=添加更多LESU机械方块不只会提升LESU的储能量，还会使其升级到MV等级。
-
-# Quest: L.E.S.U. Upgrade - HV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIw.name=LESU升级-HV等级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHIw.desc=升级到HV等级需要一组以上的LESU机械方块。更多方块，更多能量，更强能耐。
-
-# Quest: L.E.S.U. Upgrade - EV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.name=LESU升级-EV等级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJA.desc=接近8组LESU机械方块，能使你的LESU达到EV电压。到目前为止都不难。
-
-# Quest: L.E.S.U. Upgrade - IV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.name=LESU升级-IV等级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJQ.desc=24组LESU机械方块。你的物品栏确实能装下它们，但把它们合成出来就是另一个问题了。%n%n[note]如果你不想事先清空背包的话，做出足够的数量后勾选复选框即可。[/note]
-
-# Quest: L.E.S.U. Upgrade - LuV Tier
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.name=LESU升级-LuV等级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHJg.desc=想要到达LESU所能承载的最高电压，你需要添加更多的LESU机械方块。用8193个LESU机械方块（已计入此前的所有升级所需）能使LESU接受LuV电压输入。%n%n[note]我是说，你可以那么做，但只要在自动合成完成后勾选复选框就好了。[/note]
 
 # Quest: Transformers, Roll Out!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHgg.name=变形金刚，出击！（变压器）
@@ -11667,7 +11639,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIiA.desc=育种红石蜂时，蜂箱下�
 
 # Quest: Monastic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIiQ.name=僧侣蜂
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIiQ.desc=僧侣蜂无法在野生蜂巢中发现，也无法培育出来。你只能寻找养蜂员村民交易获得它。有许多方法可以制造更多村民，研究研究吧。%n%n[note]交易员笔记：%n%n养蜂员村民生成于栅栏围成的后院中含有蜂箱的屋子里。如果蜂箱消失了，村民也不会生成。或者，额，另一位玩家已经过来搜刮走了蜂箱；他们也有可能把村民一块绑走了。养蜂员村民身着养蜂员套装。他们的初始交易大概率不包括这种蜂。你会需要通过交易可用交易来刷出它。如果交易需要公主蜂，卑贱种是可用的。值得一提的是他还提供用若干原木换取蜂房的交易。这可比自己做方柏霓多了！如果交易锁定了，进行一次“最右侧”交易应该能解锁之前的交易，从而你可以继续尝试刷出这个交易。%n%n你可以在LV阶段制作一个黄金套索然后带着村民跑路。如果你打算这么做的话，请准备一个高度要塞化的地点。即使一格宽的墙壁也无法完全阻挡所有僵尸。可以考虑在不需要交易的时候将村民留在黄金套索内。%n%n养蜂人笔记：%n%n僧侣蜂的基础生育能力是1x。这真的很讨厌。每个生命周期结束后，你只能获得一只公主蜂和一只雄蜂。就这么多。你不会获得多余的个体来进行持续繁殖。如果你不能直接改变基因组，那么你可以尝试用僧侣雄蜂转换凛冬公主蜂（或其他繁殖力高的蜂种），以获得更高的繁殖力。%n%n另一方面，它们的长寿命也有助于培育生产蜂，这样就不会很快让雄蜂充斥你的蜜蜂产品存储。%n%n“僧侣线”的蜜蜂还有其他怪癖。它们会以小麦和书架等物品作为授粉源。它们有时会表现出令人讨厌的攻击性。由于它们寿命较长，因此需要某种能缩短其繁殖周期的东西——比如湮灭框架。你一开始会得到一种喜欢平均温度和湿度的蜜蜂，但它们的后代会逐渐适应极端恶劣和干旱的环境（但不会适应地狱！）。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIiQ.desc=僧侣蜂无法在野生蜂巢中发现，也无法培育出来。你只能寻找养蜂员村民交易获得它。有许多方法可以制造更多村民，研究研究吧。%n%n[note]交易员笔记：%n%n养蜂员村民生成于栅栏围成的后院中含有蜂箱的屋子里。如果蜂箱消失了，村民也不会生成。或者，额，另一位玩家已经过来搜刮走了蜂箱；他们也有可能把村民一块绑走了。养蜂员村民身着养蜂员套装。他们的初始交易大概率不包括这种蜂。你会需要通过交易可用交易来刷出它。如果交易需要公主蜂，卑贱种是可用的。值得一提的是他还提供用若干原木换取蜂房的交易。这可比自己做轻松多了！如果交易锁定了，进行一次“最右侧”交易应该能解锁之前的交易，从而你可以继续尝试刷出这个交易。%n%n你可以在LV阶段制作一个黄金套索然后带着村民跑路。如果你打算这么做的话，请准备一个高度要塞化的地点。即使一格宽的墙壁也无法完全阻挡所有僵尸。可以考虑在不需要交易的时候将村民留在黄金套索内。%n%n养蜂人笔记：%n%n僧侣蜂的基础生育能力是1x。这真的很讨厌。每个生命周期结束后，你只能获得一只公主蜂和一只雄蜂。就这么多。你不会获得多余的个体来进行持续繁殖。如果你不能直接改变基因组，那么你可以尝试用僧侣雄蜂转换凛冬公主蜂（或其他繁殖力高的蜂种），以获得更高的繁殖力。%n%n另一方面，它们的长寿命也有助于培育生产蜂，这样就不会很快让雄蜂充斥你的蜜蜂产品存储。%n%n“僧侣线”的蜜蜂还有其他怪癖。它们会以小麦和书架等物品作为授粉源。它们有时会表现出令人讨厌的攻击性。由于它们寿命较长，因此需要某种能缩短其繁殖周期的东西——比如湮灭框架。你一开始会得到一种喜欢平均温度和湿度的蜜蜂，但它们的后代会逐渐适应极端恶劣和干旱的环境（但不会适应地狱！）。[/note]
 
 # Quest: Vibrant Alloy
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIig.name=脉冲合金蜂
