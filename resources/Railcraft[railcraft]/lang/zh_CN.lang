@@ -29,17 +29,17 @@ command.railcraft.railcraft.debug.desc=-%s: 调试工具
 command.railcraft.railcraft.debug.help=用于调试困难问题的工具.
 command.railcraft.railcraft.debug.format=格式: /%s
 
-command.railcraft.railcraft.debug.tile.desc=- %s : 方块调试工具.
+command.railcraft.railcraft.debug.tile.desc=- %s：方块调试工具.
 command.railcraft.railcraft.debug.tile.help=用于调试方块.
-command.railcraft.railcraft.debug.tile.format=格式: /%s x y z
+command.railcraft.railcraft.debug.tile.format=格式：/%s x y z
 
-command.railcraft.railcraft.debug.tile.controller.desc=- %s : 控制器调试工具
+command.railcraft.railcraft.debug.tile.controller.desc=- %s：控制器调试工具
 command.railcraft.railcraft.debug.tile.controller.help=用于调试信号控制器方块.
-command.railcraft.railcraft.debug.tile.controller.format=格式: /%s x y z
+command.railcraft.railcraft.debug.tile.controller.format=格式：/%s x y z
 
-command.railcraft.railcraft.debug.tile.receiver.desc=- %s : 接收器调试工具
+command.railcraft.railcraft.debug.tile.receiver.desc=- %s：接收器调试工具
 command.railcraft.railcraft.debug.tile.receiver.help=用于调试信号接收器方块.
-command.railcraft.railcraft.debug.tile.receiver.format=格式: /%s x y z
+command.railcraft.railcraft.debug.tile.receiver.format=格式：/%s x y z
 
 death.railcraft.bore.1=%s阻碍了前进的道路
 death.railcraft.bore.2=%s试图螳臂当车
@@ -1010,11 +1010,11 @@ tile.railcraft.slab.abyssal.fitted.name=匀称深渊台阶
 tile.railcraft.slab.bleachedbone.block.name=白骨台阶
 tile.railcraft.slab.bleachedbone.brick.name=白骨砖台阶
 tile.railcraft.slab.bleachedbone.cobble.name=白骨圆石台阶
-tile.railcraft.slab.bleachedbone.fitted.name=均称白骨台阶
+tile.railcraft.slab.bleachedbone.fitted.name=匀称白骨台阶
 tile.railcraft.slab.bloodstained.block.name=污血台阶
 tile.railcraft.slab.bloodstained.brick.name=污血砖台阶
 tile.railcraft.slab.bloodstained.cobble.name=污血圆石台阶
-tile.railcraft.slab.bloodstained.fitted.name=均称污血台阶
+tile.railcraft.slab.bloodstained.fitted.name=匀称污血台阶
 tile.railcraft.slab.concrete.name=混凝土台阶
 tile.railcraft.slab.copper.name=铜台阶
 tile.railcraft.slab.creosote.name=杂酚油木方块台阶
@@ -1079,7 +1079,7 @@ tile.railcraft.stair.iron.name=铁楼梯
 tile.railcraft.stair.lead.name=铅楼梯
 tile.railcraft.stair.nether.block.name=下界方块楼梯
 tile.railcraft.stair.nether.cobble.name=下界圆石楼梯
-tile.railcraft.stair.nether.fitted.name=均称下界楼梯
+tile.railcraft.stair.nether.fitted.name=匀称下界楼梯
 tile.railcraft.stair.obsidian.name=黑曜石楼梯
 tile.railcraft.stair.packed.ice.name=蓝冰楼梯
 tile.railcraft.stair.quarried.block.name=采掘楼梯

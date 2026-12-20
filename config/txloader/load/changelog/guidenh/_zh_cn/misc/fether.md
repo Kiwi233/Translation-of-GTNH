@@ -15,7 +15,7 @@ date: 2026-05-22
 - 一整套新的石英系护甲与工具
 - 可以在下界 ~~带着杀意地~~ 睡觉的床！
 - 全新的诡异风格树木贴图
-- 作为萤石来源的辉光花
+- 作为荧石来源的辉光花
 - 还有一些全新的食物可以试试！
 
 <FloatingImage src="../assets/misc/fether.png" wrap="square" align="left" displayWidth="256">

@@ -101,7 +101,7 @@ death.attack.cropsnh:heartAttack=%1$s喝了太多咖啡
 death.attack.cropsnh:heartAttack.player=%1$s在与%2$s战斗时突发心脏病
 
 # Tooltips
-cropsnh_tooltip.plantLens.weeds=杂草 ── §c野火烧的尽§r
+cropsnh_tooltip.plantLens.weeds=杂草 ── §c野火烧得尽§r
 cropsnh_tooltip.plantLens.seed=种子：%1$s
 cropsnh_tooltip.plantLens.empty=未种植作物
 cropsnh_tooltip.plantLens.isSick=§c生病了，无法生长！§r
@@ -168,99 +168,30 @@ cropsnh_tooltip.biomeTag.BEACH=沙滩
 
 # Crop Breeder
 cropsnh.recipes.cropBreeder=作物培育机
-cropsnh_tooltip.cropBreeder.0=可确定地培育作物
-cropsnh_tooltip.cropBreeder.1=每级§c等级§7需要消耗%1$s§a富集肥料§7
-cropsnh_tooltip.cropBreeder.2=每点§c属性§7需要消耗%1$s§a富集肥料§7
-cropsnh_tooltip.cropBreeder.3=输出的种子属性会是亲本的平均值
-cropsnh_tooltip.cropBreeder.4=成功率%1$s%%
-cropsnh_tooltip.cropBreeder.5=可存储 %1$s 流体
 cropsnh_tooltip.cropBreeder.mv_warn=§c无法培育高属性种子§7
 cropsnh_nei.cropBreeder.tooltip.fluidCost=消耗 = 输出等级 * %1$s + (生长速度 + 产量 + 抗性) * %2$s
 cropsnh_nei.cropBreeder.tooltip.outputStats=最终作物属性为亲本的平均值
 cropsnh_nei.cropBreeder.tooltip.successChance=成功率与机器等级有关
-cropsnh_tooltip.cropBreeder.name.1=基础作物培育机
-cropsnh_tooltip.cropBreeder.name.2=进阶作物培育机
-cropsnh_tooltip.cropBreeder.name.3=进阶作物培育机 II
-cropsnh_tooltip.cropBreeder.name.4=进阶作物培育机 III
-cropsnh_tooltip.cropBreeder.name.5=进阶作物培育机 IV
-cropsnh_tooltip.cropBreeder.name.6=精英作物培育机
-cropsnh_tooltip.cropBreeder.name.7=精英作物培育机 II
-cropsnh_tooltip.cropBreeder.name.8=终极基因配对器
-cropsnh_tooltip.cropBreeder.name.9=史诗基因配对器
-cropsnh_tooltip.cropBreeder.name.10=史诗基因配对器 II
-cropsnh_tooltip.cropBreeder.name.11=史诗基因配对器 III
-cropsnh_tooltip.cropBreeder.name.12=史诗基因配对器 IV
 
 # Crop Gene Extractor
 cropsnh.recipes.cropGeneExtractor=作物基因提取器
-cropsnh_tooltip.cropGeneExtractor.0=它可以提取作物的基因
-cropsnh_tooltip.cropGeneExtractor.1=使用编程电路来决定提取哪一个基因
-cropsnh_tooltip.cropGeneExtractor.2=1：物种，2：生长速度，3：产量，4：抗性
 cropsnh_nei.cropGeneExtractor.tooltip.scanSpecimen=已扫描物种数据
 cropsnh_nei.cropGeneExtractor.tooltip.scanGrowth=已扫描生长速度数据
 cropsnh_nei.cropGeneExtractor.tooltip.scanGain=已扫描产量数据
 cropsnh_nei.cropGeneExtractor.tooltip.scanResistance=已扫描抗性数据
-cropsnh_tooltip.cropGeneExtractor.name.4=基础作物基因提取器
-cropsnh_tooltip.cropGeneExtractor.name.5=进阶作物基因提取器
-cropsnh_tooltip.cropGeneExtractor.name.6=精英作物基因提取器
-cropsnh_tooltip.cropGeneExtractor.name.7=精英作物基因提取器 II
-cropsnh_tooltip.cropGeneExtractor.name.8=终极基因组收割器
-cropsnh_tooltip.cropGeneExtractor.name.9=史诗基因组收割器
-cropsnh_tooltip.cropGeneExtractor.name.10=史诗基因组收割器 II
-cropsnh_tooltip.cropGeneExtractor.name.11=史诗基因组收割器 III
-cropsnh_tooltip.cropGeneExtractor.name.12=史诗基因组收割器 IV
 
 # Crop Synthesizer
 cropsnh.recipes.cropSynthesizer=作物合成器
-cropsnh_tooltip.cropSynthesizer.0=它可以通过数据球的数据合成作物
-cropsnh_tooltip.cropSynthesizer.1=每级§c等级§7需要消耗%1$s§dUUM§7
-cropsnh_tooltip.cropSynthesizer.2=每点§c属性§7需要消耗%1$s§dUUM§7
-cropsnh_tooltip.cropSynthesizer.3=消耗%1$s电流
 cropsnh_nei.cropSynthesizer.tooltip.fluidCost=消耗 = 作物等级 * %1$s + (生长速度 + 产量 + 抗性) * %2$s
 cropsnh_nei.cropSynthesizer.tooltip.output=作物属性由数据球的数据决定
-cropsnh_tooltip.cropSynthesizer.name.4=基础作物合成器
-cropsnh_tooltip.cropSynthesizer.name.5=进阶作物合成器
-cropsnh_tooltip.cropSynthesizer.name.6=精英作物合成器
-cropsnh_tooltip.cropSynthesizer.name.7=精英作物合成器 II
-cropsnh_tooltip.cropSynthesizer.name.8=终极植物缔造者
-cropsnh_tooltip.cropSynthesizer.name.9=史诗植物缔造者
-cropsnh_tooltip.cropSynthesizer.name.10=史诗植物缔造者 II
-cropsnh_tooltip.cropSynthesizer.name.11=史诗植物缔造者 III
-cropsnh_tooltip.cropSynthesizer.name.12=史诗植物缔造者 IV
 
 # Seed Generator
 cropsnh.recipes.seedGenerator=种子生成器
-cropsnh_tooltip.seedGenerator.0=通过已有种子产生更多种子
-cropsnh_tooltip.seedGenerator.1=每点§c属性§7需要消耗%1$s§a富集肥料§7
-cropsnh_tooltip.seedGenerator.2=并非所有作物可以通过这台机器复制
-cropsnh_tooltip.seedGenerator.3=可存储 %1$s 流体
 cropsnh_tooltip.seedGenerator.mv_warn=§c无法复制高属性种子§7
 cropsnh_nei.seedGenerator.tooltip.fluidCost=消耗 = %1$s * (生长速度 + 产量 + 抗性)
-cropsnh_tooltip.seedGenerator.name.1=基础种子生成器
-cropsnh_tooltip.seedGenerator.name.2=进阶种子生成器
-cropsnh_tooltip.seedGenerator.name.3=进阶种子生成器 II
-cropsnh_tooltip.seedGenerator.name.4=进阶种子生成器 III
-cropsnh_tooltip.seedGenerator.name.5=进阶种子生成器 IV
-cropsnh_tooltip.seedGenerator.name.6=精英种子生成器
-cropsnh_tooltip.seedGenerator.name.7=精英种子生成器 II
-cropsnh_tooltip.seedGenerator.name.8=终极种子复制机
-cropsnh_tooltip.seedGenerator.name.9=史诗种子复制机
-cropsnh_tooltip.seedGenerator.name.10=史诗种子复制机 II
-cropsnh_tooltip.seedGenerator.name.11=史诗种子复制机 III
-cropsnh_tooltip.seedGenerator.name.12=史诗种子复制机 IV
 
 # Crop Manager
 cropsnh.recipes.cropManager=作物管理器
-cropsnh_tooltip.cropManager.description=在一片较大的范围内自动收获和养护作物
-cropsnh_tooltip.cropManager.tooltip.0=灌溉，施肥和除草功能可以分别开关
-cropsnh_tooltip.cropManager.tooltip.1=每收获一次作物消耗%1$s EU
-cropsnh_tooltip.cropManager.tooltip.2=每养护一次操作消耗%1$sEU
-cropsnh_tooltip.cropManager.tooltip.3=可以收获%s格上下的作物
-cropsnh_tooltip.cropManager.tooltip.4=范围: %1$sx%2$sx%1$s 方块
-cropsnh_tooltip.cropManager.tooltip.5=有%1$s的概率额外产出
-cropsnh_tooltip.cropManager.tooltip.6=可装%1$s水
-cropsnh_tooltip.cropManager.tooltip.7=可装%1$s肥料
-cropsnh_tooltip.cropManager.tooltip.8=可装%1$s除草剂
 cropsnh_tooltip.cropManager.toggle.water=浇水
 cropsnh_tooltip.cropManager.toggle.weedEX=除草剂施用
 cropsnh_tooltip.cropManager.toggle.fertilizer=施肥
@@ -270,26 +201,10 @@ cropsnh_tooltip.cropManager.toggle.disabled=§7已禁用§r
 cropsnh_tooltip.cropManager.waterStorage=水：%1$s%3$s / %2$s%3$s
 cropsnh_tooltip.cropManager.weedEXStorage=除草剂：%1$s%3$s / %2$s%3$s
 cropsnh_tooltip.cropManager.liquidFertilizerStorage=液态肥料：%1$s%3$s / %2$s%3$s
-cropsnh_tooltip.cropManager.name.1=基础作物管理器
-cropsnh_tooltip.cropManager.name.2=进阶作物管理器
-cropsnh_tooltip.cropManager.name.3=进阶作物管理器 II
-cropsnh_tooltip.cropManager.name.4=进阶作物管理器 III
-cropsnh_tooltip.cropManager.name.5=进阶作物管理器 IV
-cropsnh_tooltip.cropManager.name.6=精英作物管理器
-cropsnh_tooltip.cropManager.name.7=精英作物管理器 II
-cropsnh_tooltip.cropManager.name.8=终极伊甸园园丁
-cropsnh_tooltip.cropManager.name.9=史诗伊甸园园丁
-cropsnh_tooltip.cropManager.name.10=史诗伊甸园园丁 II
-cropsnh_tooltip.cropManager.name.11=史诗伊甸园园丁 III
-cropsnh_tooltip.cropManager.name.12=史诗伊甸园园丁 IV
 
 # Industrial Farm Controller
-cropsnh_tooltip.industrialFarm.name=工业农场
 cropsnh_tooltip.industrialFarm.machineType=工业作物耕种机，IF
-cropsnh_tooltip.industrialFarm.0=工业级种植作物
 # separator
-cropsnh_tooltip.industrialFarm.1=机器的§b长度§7及§b基础能量消耗§7取决于§f苗床§7的§c等级§7
-cropsnh_tooltip.industrialFarm.2=§f 升级模块§7 的 §c 等级 §7 必须和 §f 苗床 §7 的 §c 等级 §7 一致
 cropsnh_tooltip.industrialFarm.structure.controller=第二层，正面中央
 cropsnh_tooltip.industrialFarm.structure.endCasing=任意端部机械方块中央
 cropsnh_tooltip.industrialFarm.structure.glass=任意等级玻璃
@@ -470,8 +385,6 @@ cropsnh.advancedHarvestingUnit.13.name=进阶收获模块（UXV）
 
 # MTE Machine Type Flavour Text
 # multi tooltips
-cropsnh_tooltip.MBTT.multiAmpsWithUpgrade.0=§a安装了超频生长加速模块时，支持单个 TecTech 多安能源仓！
-cropsnh_tooltip.MBTT.multiAmpsWithUpgrade.1=§a使用了多A能源仓时，不能再安装普通能源仓
 # Crop Produce Flavour Text
 cropsnh_tooltip.berry.huckle.1=嘟嘟哒，嘟嘟哒
 cropsnh_tooltip.berry.huckle.2=美味甜点！
@@ -950,3 +863,72 @@ cropsnh_soilList.slimyDirt.tooltip=可在泥土、草方块或史莱姆泥土上
 cropsnh_soilList.slimyDirt.wrongSoil=这个种子只能种植在泥土、草方块或史莱姆泥土上！
 cropsnh_soilList.oil.tooltip=可在沙子、砂砾、灵魂沙或油砂上生长
 cropsnh_soilList.oil.wrongSoil=这个种子只能种植在沙子、砂砾、灵魂沙或油砂上！
+
+# Crop machine tooltips
+cropsnh_tooltip.cropBreeder.tooltip=机器类型：§e作物培育机§r\n可确定地培育作物\n产出种子的每级§c等级§7需要消耗%1$s§a富集肥料§7\n产出种子的每点§c属性§7需要消耗%2$s§a富集肥料§7\n输出的种子属性会是亲本的平均值\n成功率：%3$s\n可存储%4$s流体
+cropsnh_tooltip.cropManager.tooltip=自动收获并管理大片区域内的作物\n机器类型：§e作物管理器§r\n灌溉、施肥和除草功能可以分别开关\n每收获一次作物消耗%1$s EU\n每次养护操作消耗%2$s EU\n可收获机器上下§f%3$s§7格范围内的作物\n范围：§f%4$s§7x§f%5$s§7x§f%4$s§7格\n有§b%6$s§7的概率额外产出\n可储存%7$s水\n可储存%8$s肥料\n可储存%9$s除草剂
+cropsnh_tooltip.seedGenerator.tooltip=机器类型：§e种子生成器§r\n通过已有种子产生更多种子\n种子每点§c属性§7需要消耗%1$s§a富集肥料§7\n并非所有作物可以通过这台机器复制\n可存储%2$s流体
+cropsnh_tooltip.cropGeneExtractor.tooltip=机器类型：§e作物基因提取器§r\n它可以提取作物的基因\n使用编程电路指定要提取哪个基因\n1：物种，2：生长速度，3：产量，4：抗性
+cropsnh_tooltip.cropSynthesizer.tooltip=机器类型：§e作物合成器§r\n它可以通过数据球的数据合成作物\n产出种子的每级§c等级§7需要消耗%1$s§dUUM§7\n产出种子的每点§c属性§7需要消耗%2$s§dUUM§7\n输入电流为%3$sA
+
+# Crop machines
+gt.blockmachines.basicmachine.cropbreeder.tier.01.name=基础作物培育机
+gt.blockmachines.basicmachine.cropbreeder.tier.02.name=进阶作物培育机
+gt.blockmachines.basicmachine.cropbreeder.tier.03.name=进阶作物培育机 II
+gt.blockmachines.basicmachine.cropbreeder.tier.04.name=进阶作物培育机 III
+gt.blockmachines.basicmachine.cropbreeder.tier.05.name=进阶作物培育机 IV
+gt.blockmachines.basicmachine.cropbreeder.tier.06.name=精英作物培育机
+gt.blockmachines.basicmachine.cropbreeder.tier.07.name=精英作物培育机 II
+gt.blockmachines.basicmachine.cropbreeder.tier.08.name=终极基因配对器
+gt.blockmachines.basicmachine.cropbreeder.tier.09.name=史诗基因配对器
+gt.blockmachines.basicmachine.cropbreeder.tier.10.name=史诗基因配对器 II
+gt.blockmachines.basicmachine.cropbreeder.tier.11.name=史诗基因配对器 III
+gt.blockmachines.basicmachine.cropbreeder.tier.12.name=史诗基因配对器 IV
+
+gt.blockmachines.basicmachine.cropgeneextractor.tier.04.name=基础作物基因提取器
+gt.blockmachines.basicmachine.cropgeneextractor.tier.05.name=进阶作物基因提取器
+gt.blockmachines.basicmachine.cropgeneextractor.tier.06.name=精英作物基因提取器
+gt.blockmachines.basicmachine.cropgeneextractor.tier.07.name=精英作物基因提取器 II
+gt.blockmachines.basicmachine.cropgeneextractor.tier.08.name=终极基因组收割器
+gt.blockmachines.basicmachine.cropgeneextractor.tier.09.name=史诗基因组收割器
+gt.blockmachines.basicmachine.cropgeneextractor.tier.10.name=史诗基因组收割器 II
+gt.blockmachines.basicmachine.cropgeneextractor.tier.11.name=史诗基因组收割器 III
+gt.blockmachines.basicmachine.cropgeneextractor.tier.12.name=史诗基因组收割器 IV
+
+gt.blockmachines.basicmachine.cropmanager.tier.01.name=基础作物管理器
+gt.blockmachines.basicmachine.cropmanager.tier.02.name=进阶作物管理器
+gt.blockmachines.basicmachine.cropmanager.tier.03.name=进阶作物管理器 II
+gt.blockmachines.basicmachine.cropmanager.tier.04.name=进阶作物管理器 III
+gt.blockmachines.basicmachine.cropmanager.tier.05.name=进阶作物管理器 IV
+gt.blockmachines.basicmachine.cropmanager.tier.06.name=精英作物管理器
+gt.blockmachines.basicmachine.cropmanager.tier.07.name=精英作物管理器 II
+gt.blockmachines.basicmachine.cropmanager.tier.08.name=终极伊甸园园丁
+gt.blockmachines.basicmachine.cropmanager.tier.09.name=史诗伊甸园园丁
+gt.blockmachines.basicmachine.cropmanager.tier.10.name=史诗伊甸园园丁 II
+gt.blockmachines.basicmachine.cropmanager.tier.11.name=史诗伊甸园园丁 III
+gt.blockmachines.basicmachine.cropmanager.tier.12.name=史诗伊甸园园丁 IV
+
+gt.blockmachines.basicmachine.cropsynthesizer.tier.04.name=基础作物合成器
+gt.blockmachines.basicmachine.cropsynthesizer.tier.05.name=进阶作物合成器
+gt.blockmachines.basicmachine.cropsynthesizer.tier.06.name=精英作物合成器
+gt.blockmachines.basicmachine.cropsynthesizer.tier.07.name=精英作物合成器 II
+gt.blockmachines.basicmachine.cropsynthesizer.tier.08.name=终极植物缔造者
+gt.blockmachines.basicmachine.cropsynthesizer.tier.09.name=史诗植物缔造者
+gt.blockmachines.basicmachine.cropsynthesizer.tier.10.name=史诗植物缔造者 II
+gt.blockmachines.basicmachine.cropsynthesizer.tier.11.name=史诗植物缔造者 III
+gt.blockmachines.basicmachine.cropsynthesizer.tier.12.name=史诗植物缔造者 IV
+
+gt.blockmachines.multimachine.industrialfarm.name=工业农场
+
+gt.blockmachines.basicmachine.seedgenerator.tier.01.name=基础种子生成器
+gt.blockmachines.basicmachine.seedgenerator.tier.02.name=进阶种子生成器
+gt.blockmachines.basicmachine.seedgenerator.tier.03.name=进阶种子生成器 II
+gt.blockmachines.basicmachine.seedgenerator.tier.04.name=进阶种子生成器 III
+gt.blockmachines.basicmachine.seedgenerator.tier.05.name=进阶种子生成器 IV
+gt.blockmachines.basicmachine.seedgenerator.tier.06.name=精英种子生成器
+gt.blockmachines.basicmachine.seedgenerator.tier.07.name=精英种子生成器 II
+gt.blockmachines.basicmachine.seedgenerator.tier.08.name=终极种子复制机
+gt.blockmachines.basicmachine.seedgenerator.tier.09.name=史诗种子复制机
+gt.blockmachines.basicmachine.seedgenerator.tier.10.name=史诗种子复制机 II
+gt.blockmachines.basicmachine.seedgenerator.tier.11.name=史诗种子复制机 III
+gt.blockmachines.basicmachine.seedgenerator.tier.12.name=史诗种子复制机 IV

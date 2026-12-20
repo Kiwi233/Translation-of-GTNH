@@ -105,29 +105,29 @@ tm.research.page.WAND_AUGMENTATION.1=你觉得你已经知道了关于法杖如�
 tm.research.page.WAND_AUGMENTATION.2=法杖强化是一种模块化的升级，可以将其添加到法杖上来修改法杖的运作方式。它们可以在你的法杖上添加各种各样的能力，例如，你可以添加一个允许你在法杖中存储更多Vis的强化，或是减少Vis消耗，甚至是一个为你的法杖添加一丝黑暗力量的强化，使你的法杖能用于各种邪术领域中的建筑。每种强化只能在每根法杖上添加一次。所有强化都需要一个法杖强化核心。
 
 # Wand Augmentation: Charge Buffer
-tm.research.name.WAND_AUGMENTATION_CHARGE_BUFFER=法杖强化： 魔子缓存
+tm.research.name.WAND_AUGMENTATION_CHARGE_BUFFER=法杖强化：魔子缓存
 tm.research.desc.WAND_AUGMENTATION_CHARGE_BUFFER=塞得更多
 tm.research.page.WAND_AUGMENTATION_CHARGE_BUFFER.1=对法杖存储实际vis方式的研究已经向你展示了你可以有效地在你的法杖中存储更多的vis，只需改变杖芯某些部分的魔抗。<LINE>将这个强化应用到法杖中可额外增加25%vis储量。
 
 # Wand Augmentation: Vis Channel
-tm.research.name.WAND_AUGMENTATION_VIS_CHANNEL=法杖强化： Vis隧道
+tm.research.name.WAND_AUGMENTATION_VIS_CHANNEL=法杖强化：Vis隧道
 tm.research.desc.WAND_AUGMENTATION_VIS_CHANNEL=条条大路通罗马
 tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.1=你对法杖的研究表明，使用更好的杖端材料可以提高引导vis的效率。为此你花了大量时间和心思来寻找合适的新材料，但如果你能从现有材料中榨取更多效率呢？你最新的发现表明，大部分损耗都来自杖芯与杖端之间的传输。加入专门的神秘锭-水银通道来连接两者，可以形成低阻通路，从而有效降低法杖使用时的vis消耗。
 tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.3=在法杖上安装此强化后，杖端的vis消耗将在基础上乘以90%。例如，神秘杖端的vis消耗倍率为90%，安装此强化后将变为81%。来自装备、饰品和权杖的额外vis减免会在此效果之后正常计算。
 
 # Wand Augmentation: Tainted Core
-tm.research.name.WAND_AUGMENTATION_TAINTED_CORE=法杖强化： 腐化核心
+tm.research.name.WAND_AUGMENTATION_TAINTED_CORE=法杖强化：腐化核心
 tm.research.desc.WAND_AUGMENTATION_TAINTED_CORE=[WIP] 这让我的骨头不大舒服
 tm.research.page.WAND_AUGMENTATION_TAINTED_CORE.1=一切都有光明的一面和黑暗的一面，魔法也不例外。你作为神秘使的这段时间已经看到了黑暗艺术的一些产物，以及这些产物对你精神的副作用。你已经决定要‘在黑暗的一面畅游’，升级你的法杖将会使你能涉猎这些黑暗艺术。<LINE>将这个强化应用到法杖将赋予其与更黑暗更邪恶的魔法一起工作的能力，但有时会让你的思维被穿过这个核心的黑暗魔法影响（咒流）。
 
 # Wand Augmentation: Taint Capping
-tm.research.name.WAND_AUGMENTATION_TAINT_CAPPING=法杖强化： 腐化杖端
+tm.research.name.WAND_AUGMENTATION_TAINT_CAPPING=法杖强化：腐化杖端
 tm.research.desc.WAND_AUGMENTATION_TAINT_CAPPING=[WIP]循环再利用
 tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.1=你对魔法的研究经验告诉你，你做出的每一个选择都可能产生黑暗的后果。粗心的神秘使经常导致咒波的积累。通过你的研究，你发现咒波仅仅是一种被腐蚀、并且转变成了一种淡紫色的物质的vis。你已经找到了一种方法，可以将一种强化集成到你的杖端中，使你可以直接从咒波和腐化的物体中吸取vis。不幸的是，这种转化并非1：1，在转化过程中vis常常会中途崩溃。
 tm.research.page.WAND_AUGMENTATION_TAINT_CAPPING.3=将这个强化应用到法杖中将给予法杖从咒波和腐化的物体中吸取Vis的能力。Vis非常不稳定，有50%的几率散失在环境中而无法被法杖吸收，还有25%（如果吸收成功）的几率变异成Perditio（混沌）。<LINE>这个强化需要先安装“腐化核心”强化。
 
 # Wand Augmentation: Contact Discharge
-tm.research.name.WAND_AUGMENTATION_CONTACT_DISCHARGE=法杖强化： 接触放能
+tm.research.name.WAND_AUGMENTATION_CONTACT_DISCHARGE=法杖强化：接触放能
 tm.research.desc.WAND_AUGMENTATION_CONTACT_DISCHARGE=Vis武器化
 tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.1=你对血腥教徒们的发现进行的研究获得了一定的收获。当物体被vis穿过原子晶格时，vis在晶格中感应出魔子。这不是什么新鲜事，但随之而来的是，如果vis穿过的速度足够快并且足够致密，那么就会造成vis变异成为热动能，从而剧烈振动晶格。在生物体内，这会引起一些痛苦。
 tm.research.page.WAND_AUGMENTATION_CONTACT_DISCHARGE.3=将这个强化应用到法杖中将使其在击中实体时造成2心伤害，同时消耗法杖中所有种类vis0.15点。此伤害可以穿过通常护甲，但某些神秘类保护和附魔可能可以抵消此伤害。

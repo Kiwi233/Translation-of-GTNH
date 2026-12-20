@@ -32,6 +32,7 @@ schematica.gui.materialname=材料
 schematica.gui.materialamount=数量
 schematica.gui.materialrequired=要求
 schematica.gui.materialavailable=可用
+schematica.gui.materialmanualoption=手动选项：%d
 schematica.gui.materialdump=保存到文件
 schematica.gui.printer=投影
 
@@ -158,3 +159,5 @@ schematica.command.download.usage=/schematicaDownload <name>
 schematica.command.download.started=开始下载 %s...
 schematica.command.download.downloadSucceeded=%s 下载成功.
 schematica.command.download.downloadFail=下载失败.
+schematica.command.download.requiresUpdate=请更新Schematica以下载%s。你的客户端所用的下载格式与服务器不同。
+schematica.command.download.serverRequiresUpdate=服务器所用的Schematica下载格式不同。请更新服务器以下载蓝图。

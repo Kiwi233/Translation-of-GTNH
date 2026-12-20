@@ -1,0 +1,11 @@
+#include:gregtech:nanochip-module
+组织你的所有{yellow:电路组件}
+{hr}
+默认情况下，将同一{color-pattern:red,yellow,green,dark_aqua,aqua,light_purple,dark_purple:颜色}的输入平均分配到相应的输出端口
+可以通过在GUI中设置{dark_green:规则}来改变其行为
+{dark_green:规则}可根据输入{color-pattern:red,yellow,green,aqua,light_purple:颜色}（{dark_purple:可多选}）、输出{color-pattern:red,yellow,green,aqua,light_purple:颜色}（{dark_purple:可多选}）、输入的红石信号以及物品过滤器条件来设置
+只有满足某条{dark_green:规则}的全部条件，才会转运{yellow:电路组件}
+若存在多个{color-pattern:red,yellow,green,dark_aqua,aqua,light_purple,dark_purple:同色}的{yellow:真空传送输出端口}，将尝试在它们之间平均分配输入的{yellow:电路组件}
+可使用{white:闪存}复制或粘贴{dark_green:规则}
+{hr}
+{light_purple:{italic:NAC运行的底层逻辑！}}
