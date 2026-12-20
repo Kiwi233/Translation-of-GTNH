@@ -103,6 +103,7 @@ serverutilities.backups.retention_policy=备份保留策略
 serverutilities.backups.compression_level=压缩级别
 serverutilities.backups.backup_folder_path=备份文件夹路径
 serverutilities.backups.additional_backup_files=额外备份文件
+serverutilities.backups.backup_buildcraft_zone_maps=备份BuildCraft区域地图
 serverutilities.backups.use_separate_thread=使用独立线程
 serverutilities.backups.prefer_speed_over_backup_consistency=优先速度而非备份一致性
 serverutilities.backups.display_file_size=显示文件大小
@@ -131,6 +132,7 @@ serverutilities.debugging.dev_sidebar_buttons=仅开发模式的侧边栏按钮
 serverutilities.debugging.gui_widget_bounds=GUI 小按钮边界
 serverutilities.debugging.log_events=记录事件
 serverutilities.debugging.log_chunkloading=记录区块加载
+serverutilities.debugging.log_backup_writes=记录备份期间的写入操作
 
 serverutilities.login=登录
 serverutilities.login.enable_motd=允许服务器欢迎语
@@ -143,7 +145,9 @@ serverutilities.mixins.endermen=启用末影人Mixin
 serverutilities.mixins.bypassplayerlimit=启用绕过玩家限制Mixin
 serverutilities.mixins.farmlandtramplingprotection=启用耕地踩踏保护Mixin
 
+# Multiplayer Browser "Message of the Day"
 serverutilities.motd=服务器欢迎语
+serverutilities.motd.update_frequency=欢迎语更新频率（毫秒）
 serverutilities.motd.line1=欢迎语第一行
 serverutilities.motd.line2=欢迎语第二行
 
@@ -503,6 +507,8 @@ commands.backup.prune.usage=/backup prune preview
 commands.backup.stop.usage=/backup stop
 commands.backup.getsize.usage=/backup getsize
 commands.backup.list.usage=/backup list
+commands.backup.pause.usage=/backup pause [持续时间，例如30m、1h、5d]
+commands.backup.resume.usage=/backup resume
 commands.reload.usage=/reload [*|domain:*|domain:id]
 commands.my_settings.usage=/my_settings <config id> [value]
 commands.team.usage=/team
@@ -646,6 +652,11 @@ cmd.backup_manual_launch_oc=%s 启动了仅限已声明区块的手动备份！
 cmd.backup_already_running=备份或留存扫描正在进行中！
 cmd.backup_manual_failed=备份无法启动或完成。请查看上方错误信息与服务器日志。
 cmd.backup_not_running=备份未在运行！
+cmd.backup_paused=自动备份已暂停，可使用/backup resume恢复。
+cmd.backup_paused_until=自动备份已暂停至%s，可使用/backup resume恢复。
+cmd.backup_resumed=自动备份已恢复。
+cmd.backup_already_paused=自动备份已经暂停。
+cmd.backup_already_resumed=自动备份当前未暂停。
 cmd.backup_prune_header=保留预览（不会删除任何内容）：
 cmd.backup_prune_entry=  %s %s | %s | %s | %s
 cmd.backup_prune_keep=保留

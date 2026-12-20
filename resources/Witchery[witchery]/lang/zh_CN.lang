@@ -57,21 +57,21 @@ item.witchery:ingredient.doorAlder.name=赤杨木门
 item.witchery:ingredient.doorKey.name=山梨木门钥匙
 item.witchery:ingredient.rock.name=岩石
 item.witchery:ingredient.web.name=密网
-item.witchery:ingredient.brewVines.name=藤蔓之酿药水
-item.witchery:ingredient.brewWeb.name=蛛网之酿药水
-item.witchery:ingredient.brewThorns.name=荆棘之酿药水
-item.witchery:ingredient.brewInk.name=墨囊之酿药水
-item.witchery:ingredient.brewSprouting.name=萌芽之酿药水
-item.witchery:ingredient.brewErosion.name=侵蚀之酿药水
+item.witchery:ingredient.brewVines.name=藤蔓之酿
+item.witchery:ingredient.brewWeb.name=蛛网之酿
+item.witchery:ingredient.brewThorns.name=荆棘之酿
+item.witchery:ingredient.brewInk.name=墨囊之酿
+item.witchery:ingredient.brewSprouting.name=萌芽之酿
+item.witchery:ingredient.brewErosion.name=侵蚀之酿
 item.witchery:ingredient.berriesRowan.name=山梨树浆果
 item.witchery:ingredient.necroStone.name=死灵石
-item.witchery:ingredient.brewRaising.name=腾升之酿药水
+item.witchery:ingredient.brewRaising.name=腾升之酿
 item.witchery:ingredient.spectralDust.name=幽灵粉末
 item.witchery:ingredient.enderDew.name=末影之露
 item.witchery:ingredient.seedsArtichoke.name=水洋蓟种子
 item.witchery:ingredient.artichoke.name=水洋蓟球茎
 item.witchery:ingredient.seedsTreefyd.name=行路花种子
-item.witchery:ingredient.brewGrotesque.name=怪诞之酿药水
+item.witchery:ingredient.brewGrotesque.name=怪诞之酿
 item.witchery:ingredient.fumeFilter.name=熏气过滤器
 item.witchery:ingredient.impregnatedLeather.name=浸渍皮革
 item.witchery:arthana.name=仪祭匕首
@@ -144,7 +144,7 @@ tile.witchery:barrier.name=篱笆
 tile.witchery:dreamcatcher.name=织梦者
 tile.witchery:candelabra.name=枝状大烛台
 tile.witchery:chalice.name=圣餐杯
-tile.witchery:circle.name=心形
+tile.witchery:circle.name=心符形
 tile.witchery:circleglyphritual.name=仪式符形
 tile.witchery:circleglyphotherwhere.name=他处符形
 tile.witchery:circleglyphinfernal.name=炼狱符形
@@ -266,7 +266,7 @@ item.witchery:necromancerrobe.tip=死灵归降。||{5不死族会基本无视穿
 
 item.witchery:ingredient.creeperHeart.name=苦力怕之心
 tile.witchery:glintweed.name=闪烁草
-item.witchery:ingredient.brewLove.name=爱之酿药水
+item.witchery:ingredient.brewLove.name=爱之酿
 
 witchery.rite.priorincarnation=化身仪式{r||在玩家死去的地方召唤出他们的化身（包括其穿戴和持有的物品）。
 
@@ -280,8 +280,8 @@ witchery.rite.missingpowersource=附近没有祭坛。
 witchery.rite.insufficientpower=祭坛未能提供充沛能量……
 witchery.rite.missinglava=下边没有岩浆……
 
-item.witchery:ingredient.brewIce.name=寒霜之酿药水
-item.witchery:ingredient.brewDepths.name=深渊之酿药水
+item.witchery:ingredient.brewIce.name=寒霜之酿
+item.witchery:ingredient.brewDepths.name=深渊之酿
 item.witchery:ingredient.icyNeedle.name=冰针
 item.witchery:ingredient.frozenHeart.name=冷冻之心
 item.witchery:iceslippers.name=冰鞋
@@ -626,11 +626,11 @@ item.witchery:boline.tip=类似剪刀，但能够收割被捕获的植物和蜘�
 witchery.infuse.infusionrequired=注魔后才拥有此能力。
 witchery.infuse.nocharges=魔力不足无法使用该能力。
 
-item.witchery:ingredient.brewSolidStone.name=固化酿造（石头）
-item.witchery:ingredient.brewSolidDirt.name=固化酿造（泥土）
-item.witchery:ingredient.brewSolidSand.name=固化酿造（沙子）
-item.witchery:ingredient.brewSolidSandstone.name=固化酿造（沙石）
-item.witchery:ingredient.brewSolidErosion.name=固化酿造（侵蚀）
+item.witchery:ingredient.brewSolidStone.name=固化之酿（石头）
+item.witchery:ingredient.brewSolidDirt.name=固化之酿（泥土）
+item.witchery:ingredient.brewSolidSand.name=固化之酿（沙子）
+item.witchery:ingredient.brewSolidSandstone.name=固化之酿（沙石）
+item.witchery:ingredient.brewSolidErosion.name=固化之酿（侵蚀）
 item.witchery:ingredient.brewHollowTears.name=虚伪泪水之酿
 item.witchery:ingredient.brewSubstitution.name=置换之酿
 item.witchery:ingredient.condensedFear.name=凝集之恐惧
@@ -1048,7 +1048,7 @@ witchery:brew.iceworld=冰雪世界
 
 witchery:brew.skillincrease=你感觉到装药水的技术提升了，现在开始更少的药水会被浪费了。
 
-item.witchery:brew.water.name=无尽之水酿造
+item.witchery:brew.water.name=无尽之水之酿
 item.witchery:brew.water.tip=无尽之水 (%s/%s)
 
 

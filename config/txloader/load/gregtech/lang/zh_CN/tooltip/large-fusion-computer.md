@@ -5,3 +5,4 @@
 {hr}
 {color_note:更换配方会再次消耗启动能量}
 {color_mechanic:执行{var:eu_per_oc}/{var:time_per_oc}无损超频}
+使用{color_name:螺丝刀}切换渲染效果
