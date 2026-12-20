@@ -153,6 +153,11 @@ tc.research_name.salisarcana:CHESTSCAN=容器扫描
 tc.research_text.salisarcana:CHESTSCAN=看得更仔细些
 tc.research_page.salisarcana:CHESTSCAN.0=多亏了你在解构物品方面的研究，你现在学会了使用魔导透镜魔法般地“解构”一个方块来看到他的内部。你可以扫描任何可以容纳物品的方块，比如箱子或者漏斗，以自动地扫描其容纳的所有物品。
 
+tc.research_name.salisarcana:INFUSION_PREVIEW=三思而后注魔
+tc.research_text.salisarcana:INFUSION_PREVIEW=预览你的注魔
+tc.research_page.salisarcana:INFUSION_PREVIEW.0=是否受够了开始注魔后才在中途发现还差几滴§5魔力§0源质，或是基座排列不够稳定，足以让整个仪式分崩离析？在经历了太多次……事故之后，你终于学会让揭示护目镜提前帮你算一算。<BR>佩戴护目镜并看向一座准备就绪的注魔祭坛时，你现在就能看到配方产物、将要消耗的源质（已备齐的要素旁会有勾选标记），以及预计的注魔不稳定性。这些信息在你举起法杖启动仪式之前就能看到。
+tc.research_page.salisarcana:INFUSION_PREVIEW.1=当然，若做完这些准备后，注魔还是轰轰烈烈地失败了……好吧，祭坛是不会出错的。
+
 item.Wand.staffter.obj=手权杖
 
 focus.upgrade.salisarcana:disenchant.name=核心祛魔
@@ -280,6 +285,13 @@ salisarcana:wand_rod.special.alfheimSpiritual_staff.1=§5每2秒为每种要素�
 salisarcana:wand_rod.special.alfheimSpiritual_staff.2= §5以消耗§b部分植物魔法魔力§5为代价。
 salisarcana:wand_rod.special.alfheimSpiritual_staff.3=§5如果与亚尔夫海姆杖端搭配，减少§b魔力消耗§5的
 salisarcana:wand_rod.special.alfheimSpiritual_staff.4=§5通过你盔甲的§b魔力折扣§5来恢复魔力。
+
+salisarcana:infusion.preview.invalid=§c无效位置
+salisarcana:infusion.preview.unformed=§6手持法杖右击以激活
+salisarcana:infusion.preview.norecipe=§c未找到有效配方。
+salisarcana:infusion.preview.enchantment=需要§a%s §e级经验
+salisarcana:infusion.preview.missingessentia=§c源质不足
+salisarcana:infusion.preview.valid=§6手持法杖右击以开始
 
 salisarcana:wand_rod.special.tbthaumium=§5每2.5秒随机为§5一个未达上限的要素回复§d1点§5vis（上限为vis总量的§d10%§5）
 salisarcana:wand_rod.special.tbvoid=§5每2.5秒随机为§5一个未达上限的要素回复§d1点§5vis（上限为vis总量的§d10%§5）

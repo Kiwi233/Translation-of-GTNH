@@ -72,8 +72,8 @@ openblocks.changelog.title=开放式方块更新日志%s
 openblocks.misc.url=链接: %s
 openblocks.misc.type=类型: %s
 openblocks.misc.uses=剩余使用次数: %.2f
-openblocks.misc.color=颜色: %06X
-openblocks.misc.mode=涂鸦类型: %s
+openblocks.misc.color=颜色：%06X
+openblocks.misc.mode=涂鸦类型：%s
 openblocks.misc.mode.block=方块
 openblocks.misc.mode.panel=面板
 openblocks.misc.mode.half_panel=半高面板
@@ -82,7 +82,7 @@ openblocks.misc.mode.inverted_block=反相方块
 openblocks.misc.mode.inverted_panel=反相面板
 openblocks.misc.mode.inverted_half_panel=反相半高面板
 openblocks.misc.mode.inverted_stairs=反相楼梯
-openblocks.misc.structure_pos=调试:发现建筑物%s位于 (%d,%d,%d)
+openblocks.misc.structure_pos=调试：发现建筑物%s位于 (%d,%d,%d)
 openblocks.misc.locked=已锁定
 openblocks.misc.selected_cannon=选择加农炮发射目标
 openblocks.misc.pointed_cannon=加农炮已瞄准 %s, %s, %s
@@ -90,7 +90,7 @@ openblocks.misc.change_mode=改变至%s模式
 openblocks.misc.change_size=改变规模至 %s x %s x %s
 openblocks.misc.change_box_size=正在调整尺寸至（%d,%d,%d）：（%d,%d,%d）
 openblocks.misc.change_area_size=正在调整尺寸至 (%d,%d):(%d,%d)
-openblocks.misc.total_blocks=搭建共需要: %d 个方块
+openblocks.misc.total_blocks=搭建共需要：%d 个方块
 openblocks.misc.get_witched=为之沉迷！
 openblocks.misc.page=%d / %d 页
 openblocks.misc.oh_no_ceiling=你睡意全无,头顶空空荡荡,房子徒有四壁,令你坐立难安...
@@ -98,7 +98,7 @@ openblocks.misc.oh_no_ground=你竟然想在那里睡觉吗？！
 openblocks.misc.sleeping_bag_broken=由于初始化错误,该物品无法生效
 openblocks.misc.inverted=反相
 
-openblocks.misc.grave_msg=%s (天数: %.1f)
+openblocks.misc.grave_msg=%s (天数：%.1f)
 openblocks.misc.grave_equipped=从坟墓中装备了 %d 件物品。
 openblocks.misc.grave_to_inventory=已将 %d 件物品移动到物品栏中。
 openblocks.misc.grave_skipped=因物品栏已满，无法取走%d 个物品。
@@ -116,21 +116,21 @@ openblocks.misc.empty_slot=对应格子无物品
 openblocks.misc.pedometer.tracking_reset=重新计步
 openblocks.misc.pedometer.tracking_started=开始计步
 
-openblocks.misc.pedometer.start_point=起始位置: %s
-openblocks.misc.pedometer.speed=当前移动速度: %s
-openblocks.misc.pedometer.avg_speed=平均移动速度: %s
-openblocks.misc.pedometer.total_distance=距离起始位置: %s
+openblocks.misc.pedometer.start_point=起始位置：%s
+openblocks.misc.pedometer.speed=当前移动速度：%s
+openblocks.misc.pedometer.avg_speed=平均移动速度：%s
+openblocks.misc.pedometer.total_distance=距离起始位置：%s
 
-openblocks.misc.pedometer.straght_line_distance=直线距离: %s
-openblocks.misc.pedometer.straigh_line_speed=直线移速: %s
+openblocks.misc.pedometer.straght_line_distance=直线距离：%s
+openblocks.misc.pedometer.straigh_line_speed=直线移速：%s
 
-openblocks.misc.pedometer.last_check_distance=距离上次计步点: %s
-openblocks.misc.pedometer.last_check_speed=上次移速: %s
+openblocks.misc.pedometer.last_check_distance=距离上次计步点：%s
+openblocks.misc.pedometer.last_check_speed=上次移速：%s
 openblocks.misc.pedometer.last_check_time=自上次计步点过去了： %d 刻
 
-openblocks.misc.pedometer.total_time=总计步时长: %d 刻
+openblocks.misc.pedometer.total_time=总计步时长：%d 刻
 
-openblocks.misc.shape=形状: %s
+openblocks.misc.shape=形状：%s
 openblocks.misc.shape.sphere=球体
 openblocks.misc.shape.cylinder=圆柱
 openblocks.misc.shape.cuboid=立方
@@ -143,10 +143,10 @@ openblocks.misc.shape.octagon=八边形
 openblocks.misc.shape.axes=轴线
 openblocks.misc.shape.planes=平面
 
-openblocks.misc.box=尺寸: (%d,%d,%d):(%d,%d,%d)
-openblocks.misc.width=宽度: %d
-openblocks.misc.height=高度: %d
-openblocks.misc.depth=深度: %d
+openblocks.misc.box=尺寸：(%d,%d,%d):(%d,%d,%d)
+openblocks.misc.width=宽度：%d
+openblocks.misc.height=高度：%d
+openblocks.misc.depth=深度：%d
 
 openblocks.misc.radio.too_many=正在播放的收音机太多
 openblocks.misc.radio.invalid_stream=无效音频流
@@ -171,8 +171,8 @@ openblocks.misc.command.no_flim_flam=无效的尔虞我诈名称
 openblocks.misc.command.flim_flam_source=玩家 %s 已被 %s 成功欺骗
 openblocks.misc.command.flim_flam_target=某个有权限的人不太喜欢你.
 openblocks.misc.command.flim_flam_failed=欺骗失败！
-openblocks.misc.command.luck_added=与玩家 %s 交换运气值,当前运气值为: %d
-openblocks.misc.command.luck_current=玩家 %s 的运气值: %d
+openblocks.misc.command.luck_added=与玩家 %s 交换运气值,当前运气值为：%d
+openblocks.misc.command.luck_current=玩家 %s 的运气值：%d
 
 openblocks.misc.map.scale=比例：1：%d
 openblocks.misc.map.scale.center_x=中心X坐标：%d

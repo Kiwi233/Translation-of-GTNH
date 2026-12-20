@@ -28,7 +28,7 @@ item.enderio.itemConduitFacade.tooltip.detailed.line1=可放入喷涂机喷涂
 item.enderio.itemConduitFacade.tooltip.detailed.line2=右击一个导管可放置
 item.enderio.itemConduitFacade.tooltip.detailed.line3=当手里拿着一个扳手或者导管时 
 item.enderio.itemConduitFacade.tooltip.detailed.line4=导管框架隐藏
-item.enderio.itemConduitFacade.hardened.tooltip=硬化: 抵抗破坏以及爆炸
+item.enderio.itemConduitFacade.hardened.tooltip=硬化：抵抗破坏以及爆炸
 
 item.itemPowerConduit.name=能量导管
 enderio.itemPowerConduit.name=能量导管
@@ -70,8 +70,8 @@ enderio.itemLiquidConduit.lockedType=流体种类锁定为
 enderio.itemLiquidConduit.unlockedType=流体种类解锁
 enderio.itemLiquidConduit.lockedWaila=锁定为
 
-enderio.itemLiquidConduit.tooltip.maxExtract=最大提取:
-enderio.itemLiquidConduit.tooltip.maxIo=最大流速:
+enderio.itemLiquidConduit.tooltip.maxExtract=最大提取：
+enderio.itemLiquidConduit.tooltip.maxIo=最大流速：
 enderio.itemLiquidConduit.tooltip.detailed.line1=流体流动受重力影响
 enderio.itemLiquidConduit.tooltip.detailed.line2=流量取决于流体
 enderio.itemLiquidConduit.tooltip.detailed.line3=黏性
@@ -143,8 +143,8 @@ item.itemInventoryPanelUpgrade.tooltip.detailed.line6=(无需将管道设为抽�
 
 enderio.itemGasConduit.name=气体导管
 
-enderio.itemGasConduit.tooltip.maxExtract=最大提取:
-enderio.itemGasConduit.tooltip.maxIo=最大IO:
+enderio.itemGasConduit.tooltip.maxExtract=最大提取：
+enderio.itemGasConduit.tooltip.maxIo=最大流速：
 enderio.itemGasConduit.tooltip.detailed.line1=传送和通用机械兼容的气体
 
 item.itemMEConduit.name=ME导管
@@ -182,7 +182,7 @@ enderio.itemEnderios.name="末影麦片"
 enderio.itemEnderios.tooltip.common.line1=健康早餐的一部分！
 enderio.itemEnderios.tooltip.detailed.line1=其实并不健康。含有253g糖，53g脂肪
 enderio.itemEnderios.tooltip.detailed.line2=还有394g末影粉.
-enderio.itemEnderios.tooltip.detailed.line3=末影粉的副作用包括:恶心,头晕,混乱
+enderio.itemEnderios.tooltip.detailed.line3=末影粉的副作用包括：恶心、头晕、混乱
 enderio.itemEnderios.tooltip.detailed.line4=以及随机传送.
 
 #Fluids
@@ -581,7 +581,7 @@ enderio.farm.note.noSeeds=无种子
 enderio.farm.note.noAxe=无斧子
 enderio.farm.note.noHoe=无锄头
 enderio.farm.note.noPower=能量不足
-enderio.farm.gui.baseUse=基础消耗:
+enderio.farm.gui.baseUse=基础消耗：
 
 tile.blockTank.name=流体箱
 tile.blockTank.advanced.name=高压流体箱
@@ -708,7 +708,7 @@ enderio.gui.inventorypanel.tooltip.setrecipe.line3=并重新填充该合成表
 enderio.gui.inventorypanel.tooltip.clear.line1=清除合成栏
 enderio.gui.inventorypanel.tooltip.clear.line2=将所有物品移至返还区
 enderio.gui.inventorypanel.tooltip.fuelTank=营养液槽
-enderio.gui.inventorypanel.tooltip.itemsstored=存储物品: %s
+enderio.gui.inventorypanel.tooltip.itemsstored=存储物品：%s
 enderio.gui.inventorypanel.tooltip.addrecipe.line1=存储当前合成表
 enderio.gui.inventorypanel.tooltip.addrecipe.line2=最多可存储6张合成表.
 enderio.gui.inventorypanel.tooltip.addrecipe.line3=左键一张存储合成表会将一
@@ -783,10 +783,10 @@ item.itemCoordSelector.tooltip.detailed.line3=侧面邻近的方块.
 item.itemCoordSelector.tooltip.detailed.line4=Shift右键方块来
 item.itemCoordSelector.tooltip.detailed.line5=选取特定方块.
 item.itemCoordSelector.tooltip.detailed.line6=可以在远处选取.
-enderio.itemCoordSelector.chat.newCoords=新坐标: %s
-enderio.itemCoordSelector.chat.setCoords=设置坐标: %s
-enderio.itemCoordSelector.chat.newDimension=新维度: %s
-enderio.itemCoordSelector.chat.setDimension=设置维度: %s
+enderio.itemCoordSelector.chat.newCoords=新坐标：%s
+enderio.itemCoordSelector.chat.setCoords=设置坐标：%s
+enderio.itemCoordSelector.chat.newDimension=新维度：%s
+enderio.itemCoordSelector.chat.setDimension=设置维度：%s
 enderio.itemConduitProbe.chat.copied=已复制导管设置
 enderio.itemOCConduit.chat.channel=频道%s位于%s
 enderio.itemOCConduit.chat.connectedTo=连接到：%s
@@ -796,7 +796,7 @@ enderio.itemOCConduit.chat.noNetwork=在%s处没有网络
 
 #Painter
 tile.blockPainter.name=喷涂机
-enderio.blockPainter.paintedWith=喷涂:
+enderio.blockPainter.paintedWith=喷涂：
 enderio.blockPainter.paintedWith.none=§o无§r
 tile.blockPaintedFence.name=喷涂栅栏
 tile.blockPaintedFenceGate.name=喷涂门
@@ -809,7 +809,7 @@ tile.blockPaintedGlowstone.name=喷涂荧石
 tile.blockPaintedCarpet.name=喷涂地毯
 enderio.painter.tooltip.wasPainted=§o你认为这是干嘛用的?
 
-tile.blockPainter.tooltip.detailed.line1=用于喷涂:
+tile.blockPainter.tooltip.detailed.line1=用于喷涂：
 tile.blockPainter.tooltip.detailed.line2=导管框架、楼梯、栅栏、
 tile.blockPainter.tooltip.detailed.line3=门、台阶、圆石墙、
 tile.blockPainter.tooltip.detailed.line4=玻璃框、荧石、地毯
@@ -841,9 +841,9 @@ item.enderio.itemConduitProbe.tooltip.detailed.line5=右击以粘贴
 item.enderio.itemConduitProbe.tooltip.detailed.line6=使用shift加鼠标滚轮或Y键切换模式
 
 item.itemSoulVessel.name=灵魂瓶
-enderio.item.itemSoulVessel.tooltip.health=生命:
-enderio.item.itemSoulVessel.tooltip.fluidname=流体名:
-enderio.item.itemSoulVessel.tooltip.color=颜色:
+enderio.item.itemSoulVessel.tooltip.health=生命：
+enderio.item.itemSoulVessel.tooltip.fluidname=流体名：
+enderio.item.itemSoulVessel.tooltip.color=颜色：
 enderio.item.itemSoulVessel.tooltip.empty=空
 item.itemSoulVessel.tooltip.detailed.line1=右击一个怪物
 item.itemSoulVessel.tooltip.detailed.line2=可捕获其灵魂
@@ -945,27 +945,27 @@ enderio.item.stellar_boots.tooltip.line1=充能后
 enderio.item.stellar_boots.tooltip.line2=免疫跌落伤害
 
 enderio.darksteel.upgrade.empowered_one.name=注能
-enderio.darksteel.upgrade.empowered_one.tooltip.detailed.line1=能量: $P
+enderio.darksteel.upgrade.empowered_one.tooltip.detailed.line1=能量：$P
 enderio.darksteel.upgrade.empowered_one.tooltip.detailed.line2=能量将抵消
 enderio.darksteel.upgrade.empowered_one.tooltip.detailed.line3=$D%耐久损耗
 
 enderio.darksteel.upgrade.empowered_two.name=注能 II
-enderio.darksteel.upgrade.empowered_two.tooltip.detailed.line1=能量: $P
+enderio.darksteel.upgrade.empowered_two.tooltip.detailed.line1=能量：$P
 enderio.darksteel.upgrade.empowered_two.tooltip.detailed.line2=能量将抵消
 enderio.darksteel.upgrade.empowered_two.tooltip.detailed.line3=$D%耐久损耗
 
 enderio.darksteel.upgrade.empowered_three.name=注能 III
-enderio.darksteel.upgrade.empowered_three.tooltip.detailed.line1=能量: $P
+enderio.darksteel.upgrade.empowered_three.tooltip.detailed.line1=能量：$P
 enderio.darksteel.upgrade.empowered_three.tooltip.detailed.line2=能量将抵消
 enderio.darksteel.upgrade.empowered_three.tooltip.detailed.line3=$D%耐久损耗
 
 enderio.darksteel.upgrade.empowered_four.name=注能 IV
-enderio.darksteel.upgrade.empowered_four.tooltip.detailed.line1=能量: $P
+enderio.darksteel.upgrade.empowered_four.tooltip.detailed.line1=能量：$P
 enderio.darksteel.upgrade.empowered_four.tooltip.detailed.line2=能量将抵消
 enderio.darksteel.upgrade.empowered_four.tooltip.detailed.line3=$D%耐久损耗
 
 enderio.darksteel.upgrade.empowered_five.name=注能 V
-enderio.darksteel.upgrade.empowered_five.tooltip.detailed.line1=能量: $P
+enderio.darksteel.upgrade.empowered_five.tooltip.detailed.line1=能量：$P
 enderio.darksteel.upgrade.empowered_five.tooltip.detailed.line2=能量将抵消
 enderio.darksteel.upgrade.empowered_five.tooltip.detailed.line3=$D%耐久损耗
 
@@ -989,7 +989,7 @@ enderio.darksteel.upgrade.sound.enabled=声波定位激活
 enderio.darksteel.upgrade.sound.disabled=声波定位禁用
 
 enderio.darksteel.upgrade.gogglesOfRevealing.name=揭示
-enderio.darksteel.upgrade.gogglesOfRevealing.tooltip.detailed.line1=Vis减免: 5%
+enderio.darksteel.upgrade.gogglesOfRevealing.tooltip.detailed.line1=Vis减免：5%
 enderio.darksteel.upgrade.gogglesOfRevealing.enabled=魔法已经显现出来
 enderio.darksteel.upgrade.gogglesOfRevealing.disabled=魔法隐藏在了普通视野当中
 
@@ -1060,13 +1060,13 @@ enderio.darksteel.upgrade.solar_three.tooltip.detailed.line1=利用阳光产能.
 
 #------GUI
 
-enderio.gui.simple.in=最大输入:
-enderio.gui.simple.out=最大输出:
+enderio.gui.simple.in=最大输入：
+enderio.gui.simple.out=最大输出：
 
 enderio.gui.available=可用
 enderio.gui.disabled=禁用
 enderio.gui.enabled=启用
-enderio.gui.max=最大:
+enderio.gui.max=最大：
 enderio.gui.progress=进程 {0,number}%
 enderio.gui.receive=接收
 enderio.gui.send=发送
@@ -1102,14 +1102,14 @@ enderio.gui.machine.ioMode.push=推
 enderio.gui.machine.ioMode.disabled=禁用
 enderio.gui.machine.ioMode.pullPush=推 / 拉
 enderio.gui.machine.ioMode.pullPush.colored=%s推 %s/ %s拉
-enderio.gui.machine.ioMode=模式: %s
+enderio.gui.machine.ioMode=模式：%s
 enderio.gui.machine.poweredspawner.capture=捕获
 enderio.gui.machine.poweredspawner.spawn=生成
 enderio.gui.machine.receivefilter=接收过滤
 enderio.gui.machine.sendfilter=发送过滤
 enderio.gui.machine.sendReceivebuffer=发送/接收缓存
 enderio.gui.machine.localbuffer=本地缓存
-enderio.gui.machine.upkeep=维持:
+enderio.gui.machine.upkeep=维持：
 enderio.gui.machine.bufferingstacks=缓冲多个物品
 enderio.gui.machine.bufferingsingle=缓冲单个物品
 enderio.gui.machine.percraft=每次合成

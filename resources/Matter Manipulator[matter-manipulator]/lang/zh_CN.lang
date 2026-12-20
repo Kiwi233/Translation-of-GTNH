@@ -114,8 +114,9 @@ mm.gui.smart_copy.off=关
 mm.info.error.out_of_eu=物质操纵者EU耗尽。
 mm.info.error.could_not_place=无法放置剩余的%s个方块。
 mm.info.finished_placing=方块放置完毕。
-mm.info.warning.could_not_find=找不到物品，将暂时跳过%d个方块：
+mm.info.warning.could_not_find=找不到物品，将暂时跳过%s个方块：
 mm.info.warning.of_item=  %s x %s
+mm.info.analyzed=已分析%s个方块
 mm.info.placed_remaining=放置了%s个方块（剩余%s个）
 mm.info.warning.only_message=（位于 %s, %s, %s 的方块）警告：%s
 mm.info.warning.with_block=（位于 %s, %s, %s (%s) 的方块）警告：%s
@@ -187,6 +188,7 @@ mm.info.error.cannot_extract_while_qc_on=量子计算机运行时，量子计算
 mm.info.error.too_many_upgrades=尝试安装过多升级：其余部分已销毁（这是一个错误，请报告此问题）
 mm.info.error.could_not_place_blocks=由于游戏崩溃，无法放置方块。请检查日志以获取更多信息。
 mm.info.missing=%s%s：%s%s%s（缺少%s%s%s）
+mm.info.work_pending=正在等待其他建造任务
 
 mm.direction.down=下
 mm.direction.east=东
@@ -326,3 +328,8 @@ mm.tooltip.moving.cut_b=剪切坐标B：%s
 mm.tooltip.exchanging.removable=可移动方块：%s
 mm.tooltip.exchanging.replacing=将方块替换为：%s
 mm.tooltip.cable=线缆：%s
+
+# Quantum Uplink
+gt.blockmachines.hatch.mmuplink.me.name=量子上行链路ME连接仓
+gt.blockmachines.hatch.mmuplink.me.tooltip=量子上行链路ME连接仓。\n使用剪线钳右键点击可更改ME连接行为。\n使用螺丝刀右键点击可清除所有已存储计划并取消所有作业。
+gt.blockmachines.multimachine.mmuplink.name=物质操纵者量子上行链路

@@ -259,6 +259,7 @@ ingameinfoxml.tag.dimension.desc=维度名称.
 ingameinfoxml.tag.dimensionid.desc=维度id.
 ingameinfoxml.tag.biome.desc=生物群系名称.
 ingameinfoxml.tag.biomeid.desc=生物群系id.
+ingameinfoxml.tag.biomeprecipitation.desc=若当前生物群系可以发生降水，则为§etrue§r，否则为§efalse§r。
 ingameinfoxml.tag.daytime.desc=如果是白天，返回§etrue§r，否则返回§efalse§r。
 ingameinfoxml.tag.raining.desc=如果在下雨，返回§etrue§r，否则返回§efalse§r。
 ingameinfoxml.tag.thundering.desc=如果是雷暴天气，返回§etrue§r，否则返回§efalse§r。
@@ -301,6 +302,7 @@ ingameinfoxml.tag.tcwarpperm.desc=玩家的永久扭曲.
 ingameinfoxml.tag.tcwarpsticky.desc=玩家的一般扭曲(附着性).
 ingameinfoxml.tag.tcwarptemp.desc=玩家的暂时性扭曲.
 ingameinfoxml.tag.tcwarptotal.desc=玩家的总扭曲.
+ingameinfoxml.tag.tcwarpequipped.desc=手持物品、穿戴的盔甲及饰品所产生的扭曲值。
 
 # gui - tag list - integration - gregtech
 ingameinfoxml.tag.gtnewore.desc=§etrue§r 以启用矿脉等距生成，§efalse§r 使用旧版生成逻辑（坐标轴对称）。
